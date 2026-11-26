@@ -83,8 +83,8 @@ czyli zanim ten kod w ogóle zdąży się wykonać. Umieściłem ją w sumie nie
 |---|---|---|---|---|
 | 🎨 **SunWebUI Edytor** | wizualne projektowanie interfejsu → HTML/CSS/JS, Fyne, TUI + szablon backendu Go | [v01.17.02](SunWebUI_edytor_v01.17.02.exe) | [v01.17.01](Linux/SunWebUI_edytor_v01.17.01) | – |
 | 🗄️ **SunGo DB Designer** | projektowanie bazy danych na diagramie → struktury Go, migracje SQL, CRUD | [v01.00.01](SunDB_designer_v01.00.01.exe) | [v01.00.01](Linux/SunDB_designer_v01.00.01) | – |
-| 📖 **SunMD View** | szybka przeglądarka plików Markdown | [v02.05.00](SunMDView_v02.05.00.exe) | [v02.05.00](Linux/SunMDView_v02.05.00) | – |
-| 📝 **SunMD Editor** | edytor Markdown z podglądem na żywo i podpowiadaniem składni | [v02.02.02](SunMD_Editor_v02.02.02.exe) | [v02.00.02](Linux/SunMD_Editor_v02.00.02) | – |
+| 📖 **SunMD View** | szybka przeglądarka plików Markdown | [v02.05.01](SunMDView_v02.05.01.exe) | [v02.05.00](Linux/SunMDView_v02.05.00) | – |
+| 📝 **SunMD Editor** | edytor Markdown z podglądem na żywo i podpowiadaniem składni | [v02.03.03](SunMD_Editor_v02.03.03.exe) | [v02.00.02](Linux/SunMD_Editor_v02.00.02) | – |
 | 🔌 **SunDEBUnal** | terminal portu szeregowego (COM/UART) i TCP/Telnet z emulatorem VT220. Wersja Finalna - nie będzie dalej rozwijana. | [v2.1.0](SunDEBUnal_v2.1.0.exe) | – | – |
 | 🖥️ **SunVT220** | terminal VT220 (COM / TCP / Telnet / SSH) | [v01.20.11](SunVT220_v01.20.11.exe) | [v01.20.11](Linux/SunVT220_v01.20.11) | – |
 | 📈 **SunPLOT** | wykres na żywo danych z mikrokontrolera (UART / TCP) | [v00.05.01](SunPLOT_v00.05.01.exe) | [v00.05.01](Linux/SunPLOT_v00.05.01) | – |
